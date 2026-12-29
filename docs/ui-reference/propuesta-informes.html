@@ -1,81 +1,127 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Informes y estadísticas — propuesta</title><style>
-:root{--amber:#e8a33d;--ink:#1f2330;--muted:#5d6272;--line:#c9ccd6;--card:#e4e4ea;--ok:#1f7a45;--bad:#b3261e;--primary:#3e67e6}
-*{box-sizing:border-box}body{margin:0;width:1400px;font-family:Roboto,"Segoe UI",Arial,sans-serif;color:var(--ink);background:linear-gradient(120deg,#5b5ef0,#2a9fe0);padding:22px}
-h1{color:#fff;font-size:26px;margin:0 0 4px}.sub{color:#fff;font-size:15px;margin:0 0 16px;opacity:.95}
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Informes en PDF directo — propuesta D5</title><style>
+:root{--amber:#e8a33d;--ink:#1f2330;--muted:#5d6272;--line:#c9ccd6;--card:#e4e4ea;--ok:#1f7a45;--bad:#b3261e;--primary:#3e67e6;--stage:#525659}
+*{box-sizing:border-box}body{margin:0;width:1400px;font-family:Roboto,"Segoe UI",Arial,sans-serif;color:var(--ink);background:linear-gradient(120deg,#5b5ef0,#2a9fe0);padding:20px}
+h1{color:#fff;font-size:25px;margin:0 0 4px}.sub{color:#fff;font-size:14.5px;margin:0 0 14px;opacity:.95}
 .layout{display:grid;grid-template-columns:1.85fr 1fr;gap:18px;align-items:start}
-.card{background:var(--card);border-radius:10px;padding:16px;border:1px solid #fff8}
-.panel{background:#fff;border-radius:8px;padding:16px;border:1px solid var(--line);margin-bottom:12px}
-.panel:last-child{margin-bottom:0}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-.chips{display:flex;gap:6px}
-.chip{background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;font-size:14px;color:var(--ink)}
+.card{background:var(--card);border-radius:10px;padding:14px;border:1px solid #fff8}
+/* MediaViewer (PDF directo en tarjeta izquierda) */
+.viewer{background:var(--stage);border-radius:8px;overflow:hidden;border:1px solid #3a3d40}
+.vbar{background:#f4f5f8;border-bottom:1px solid var(--line);padding:9px 14px;display:flex;justify-content:space-between;align-items:center}
+.vtitle{font-weight:700;font-size:15px;color:var(--ink)}
+.vtools{display:flex;gap:8px;align-items:center}
+.vbtn{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 11px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.vbtn.pri{background:var(--primary);border-color:var(--primary);color:#fff}
+.vstage{padding:18px 28px;display:flex;justify-content:center}
+/* Hoja Carta PDF */
+.sheet{background:#fff;width:100%;max-width:760px;border-radius:2px;box-shadow:0 6px 20px #0006;padding:24px 32px;color:#1b1e28}
+.lh{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid #d5d8e2;padding-bottom:10px;margin-bottom:14px;font-size:12px;color:var(--muted)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);font-size:13px}
+.mark{width:24px;height:24px;border-radius:5px;background:var(--primary);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.p-h1{font-size:19px;font-weight:700;margin:0 0 6px;text-align:center}
+.p-sub{font-size:12.5px;color:var(--muted);text-align:center;margin:0 0 12px}
+.p-lead{font-size:13.5px;line-height:1.45;margin:0 0 14px;background:#f7f8fb;padding:10px 12px;border-radius:4px;border-left:3px solid var(--primary)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.kpi{border:1px solid #d5d8e2;border-radius:4px;padding:9px 11px}
+.kpi b{font-size:20px;display:block;margin-bottom:2px}
+.kpi span{font-size:12px;font-weight:600;display:block}
+.kpi small{font-size:11.5px;color:var(--muted)}
+.kpi small.ok{color:var(--ok);font-weight:600}
+.kpi small.bad{color:var(--bad);font-weight:600}
+.p-h2{font-size:13.5px;font-weight:700;margin:0 0 8px}
+/* Gráfico vectorial horizontal webtyp/chart */
+.chart{border:1px solid #e1e3ec;border-radius:4px;padding:10px 12px;margin-bottom:12px}
+.hbar{display:grid;grid-template-columns:54px 1fr 185px;align-items:center;gap:10px;margin-bottom:7px;font-size:12.5px}
+.hbar:last-child{margin-bottom:0}
+.htrack{background:#eceef5;height:14px;border-radius:3px;overflow:hidden}
+.hfill{background:#3e67e6;height:100%}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:12px}
+th,td{border-bottom:1px solid #e2e4ec;padding:5px 6px;text-align:left}
+th{font-weight:700;background:#f6f7fa}
+td.r,th.r{text-align:right}
+.p-act{background:#fffbe9;border:1px solid #f0d58c;border-left:3.5px solid var(--amber);border-radius:4px;padding:9px 12px;font-size:12.5px;line-height:1.4}
+.p-foot{border-top:1px solid #e2e4ec;margin-top:12px;padding-top:7px;display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+/* Tarjeta derecha: período + búsqueda + lista igual a Servicios */
+.chips{display:flex;gap:6px;margin-bottom:10px}
+.chip{flex:1;text-align:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px 8px;font-size:13px;color:var(--ink)}
 .chip.on{background:var(--amber);border-color:var(--amber);font-weight:700}
-.pdfbtn{background:var(--primary);color:#fff;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:600}
-.title{font-size:21px;font-weight:700;margin:0 0 6px}
-.verdict{font-size:16px;line-height:1.45;margin:0;color:var(--ink)}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}
-.stat .num{font-size:28px;font-weight:700;margin-bottom:4px}
-.stat .lbl{font-size:14px;font-weight:600;color:var(--ink)}
-.stat .cmp{font-size:13px;color:var(--muted);margin-top:4px}
-.stat .cmp.good{color:var(--ok);font-weight:600}
-.stat .cmp.warn{color:var(--bad);font-weight:600}
-.bars-title{font-size:15px;font-weight:700;margin:0 0 12px}
-.barrow{display:grid;grid-template-columns:64px 1fr 220px;align-items:center;gap:12px;margin-bottom:10px;font-size:14px}
-.barrow:last-child{margin-bottom:0}
-.track{background:#ececf1;border-radius:6px;height:18px;overflow:hidden}
-.fill{background:var(--primary);height:100%;border-radius:6px}
-.action{background:#fffbe9;border-left:4px solid var(--amber);border-radius:6px;padding:13px 15px;font-size:15px;line-height:1.45}
-.action>b:first-child{display:block;margin-bottom:4px}
-.search{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px;color:var(--muted);margin-bottom:8px}
-.count{text-align:center;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:8px}
-.row{background:#fff;border-radius:8px;padding:12px 14px 18px;display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:10px;border:1px solid var(--line);position:relative}
+.search{background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 13px;font-size:14.5px;color:var(--muted);margin-bottom:7px}
+.count{text-align:center;font-size:12.5px;font-weight:700;margin-bottom:8px}
+.row{background:#fff;border-radius:8px;padding:11px 13px 17px;display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:9px;border:1px solid var(--line);position:relative}
 .row:last-child{margin-bottom:0}
-.row b{font-size:16px;display:block;margin-bottom:3px}
-.row small{font-size:13px;color:var(--muted);display:block;padding-right:30px}
+.row b{font-size:15px;display:block;margin-bottom:2px}
+.row small{font-size:12.5px;color:var(--muted);display:block;padding-right:28px}
 .row.sel{background:var(--amber);border-color:var(--amber)}
 .row.sel small{color:var(--ink)}
-.edge{position:absolute;right:12px;bottom:-6px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:2px 10px;font-size:12px;color:var(--ink)}
-.dots{font-size:18px;font-weight:700;line-height:1;padding:0 4px}
+.edge{position:absolute;right:12px;bottom:-6px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1.5px 9px;font-size:11.5px;color:var(--ink)}
+.dots{width:26px;height:26px;border-radius:13px;text-align:center;line-height:24px;font-size:18px;font-weight:700;flex:none}
+.dots.open{background:#fff8}
+.menu{background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px #0003;padding:8px 12px;margin:-4px 0 10px 110px;font-size:13.5px}
+.menu div{padding:5px 0;border-bottom:1px solid #f0f1f5}
+.menu div:last-child{border-bottom:none;color:var(--muted)}
 </style></head><body>
-<h1>Pantalla «Informes» — mismo diseño de «Servicios», de lo general al detalle</h1>
-<p class="sub">Datos ficticios de ejemplo. Izquierda: lectura clara + acción recomendada + PDF con membrete. Derecha: lista de informes por prioridad.</p>
+<h1>Pantalla «Informes» (D5) — el PDF listo al hacer clic, sin pantallas intermedias</h1>
+<p class="sub">Datos ficticios. Izquierda: visor PDF integrado (se lee directo y se imprime en 1 clic; si el período ya está guardado, abre al instante). Derecha: lista priorizada con ajustes en ⋮.</p>
 <div class="layout">
   <div class="card">
-    <div class="topbar">
-      <div class="chips">
-        <span class="chip on">Últimos 3 años</span>
-        <span class="chip">Año pasado</span>
-        <span class="chip">Este año</span>
+    <div class="viewer">
+      <div class="vbar">
+        <span class="vtitle">1 · Resumen general: ¿Cómo vamos? (Últimos años)</span>
+        <div class="vtools">
+          <span class="vbtn pri">🖨 Imprimir</span>
+          <span class="vbtn">⛶ Pantalla completa</span>
+        </div>
       </div>
-      <span class="pdfbtn">Ver / Imprimir PDF</span>
-    </div>
-    <div class="panel">
-      <p class="title">Resumen general: ¿Cómo vamos?</p>
-      <p class="verdict">Este año ayudamos a un <b>12 % más de vecinos</b> que el año pasado. El principal punto por mejorar son las <b>horas reservadas a las que el paciente no llega</b> (19 %): casi 1 de cada 5 cupos se pierde sin aviso.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><div class="num">4.820</div><div class="lbl">Personas atendidas</div><div class="cmp good">+520 frente al año pasado</div></div>
-      <div class="stat"><div class="num">11.340</div><div class="lbl">Atenciones realizadas</div><div class="cmp">2,4 atenciones por persona</div></div>
-      <div class="stat"><div class="num">19 %</div><div class="lbl">Horas perdidas sin aviso</div><div class="cmp warn">2.680 cupos que otro vecino pudo usar</div></div>
-    </div>
-    <div class="panel">
-      <p class="bars-title">Evolución de los últimos años</p>
-      <div class="barrow"><b>2024</b><div class="track"><div class="fill" style="width:78%"></div></div><span>8.910 atenciones · 23 % faltas</span></div>
-      <div class="barrow"><b>2025</b><div class="track"><div class="fill" style="width:89%"></div></div><span>10.120 atenciones · 21 % faltas</span></div>
-      <div class="barrow"><b>2026</b><div class="track"><div class="fill" style="width:100%"></div></div><span>11.340 atenciones · 19 % faltas</span></div>
-    </div>
-    <div class="action">
-      <b>Qué podemos hacer con este dato</b>
-      Llamar o confirmar el día anterior en las 2 especialidades con más inasistencias permitiría recuperar unas <b>110 horas al mes</b> para otros vecinos, sin contratar más personal. Abre el informe <b>«2 · Horas perdidas e inasistencias»</b> a la derecha para ver en qué servicios ocurre.
+      <div class="vstage">
+        <div class="sheet">
+          <div class="lh">
+            <div class="logo"><span class="mark">+</span> Centro de Salud Comunitario (ejemplo)</div>
+            <span>Unidad de Gestión · Generado 29-12-2026</span>
+          </div>
+          <p class="p-h1">Resumen general: ¿Cómo vamos?</p>
+          <p class="p-sub">Comparación 2024 – 2026 · Meta de inasistencia máxima: 15 %</p>
+          <p class="p-lead">En 2026 atendimos a <b>4.820 vecinos</b> (+12 % frente a 2025). El principal punto por mejorar son las <b>horas reservadas sin asistencia (19 %)</b>: casi 1 de cada 5 cupos se pierde sin aviso.</p>
+          <div class="kpis">
+            <div class="kpi"><b>4.820</b><span>Personas únicas atendidas</span><small class="ok">+520 frente a 2025</small></div>
+            <div class="kpi"><b>11.340</b><span>Atenciones realizadas</span><small>2,4 por persona al año</small></div>
+            <div class="kpi"><b>19 %</b><span>Horas perdidas sin aviso</span><small class="bad">Meta: ≤ 15 % (2.680 cupos)</small></div>
+          </div>
+          <p class="p-h2">Evolución anual de atenciones realizadas (gráfico vectorial webtyp/chart)</p>
+          <div class="chart">
+            <div class="hbar"><b>2024</b><div class="htrack"><div class="hfill" style="width:78%"></div></div><span>8.910 atenciones (23 % faltas)</span></div>
+            <div class="hbar"><b>2025</b><div class="htrack"><div class="hfill" style="width:89%"></div></div><span>10.120 atenciones (21 % faltas)</span></div>
+            <div class="hbar"><b>2026</b><div class="htrack"><div class="hfill" style="width:100%"></div></div><span>11.340 atenciones (19 % faltas)</span></div>
+          </div>
+          <table>
+            <thead><tr><th>Año</th><th class="r">Personas únicas</th><th class="r">Atenciones</th><th class="r">Horas perdidas</th><th class="r">% Inasistencia</th></tr></thead>
+            <tbody>
+              <tr><td>2024 (cerrado · guardado)</td><td class="r">3.980</td><td class="r">8.910</td><td class="r">2.660</td><td class="r">23 %</td></tr>
+              <tr><td>2025 (cerrado · guardado)</td><td class="r">4.300</td><td class="r">10.120</td><td class="r">2.690</td><td class="r">21 %</td></tr>
+              <tr><td><b>2026 (en curso)</b></td><td class="r"><b>4.820</b></td><td class="r"><b>11.340</b></td><td class="r"><b>2.680</b></td><td class="r"><b>19 %</b></td></tr>
+            </tbody>
+          </table>
+          <div class="p-act"><b>Qué decisión ayuda a tomar:</b> Confirmar el día anterior en las 2 especialidades con más faltas permitiría recuperar unas <b>110 horas al mes</b> para otros vecinos sin sumar personal. Ver detalle en informe 2.</div>
+          <div class="p-foot"><span>Av. Ejemplo 123 · Teléfono +56 2 0000 0000</span><span>Página 1 de 1</span></div>
+        </div>
+      </div>
     </div>
   </div>
   <div class="card">
+    <div class="chips">
+      <span class="chip on">Últimos años</span>
+      <span class="chip">Año pasado</span>
+      <span class="chip">Este año</span>
+    </div>
     <div class="search">🔍 Buscar informe...</div>
     <div class="count">1 / 5</div>
     <div class="row sel">
       <div><b>Resumen general: ¿Cómo vamos?</b><small>Personas ayudadas, evolución anual y principal mejora</small></div>
-      <span class="dots">⋮</span><span class="edge">1 · Resumen</span>
+      <span class="dots open">⋮</span><span class="edge">1 · Resumen</span>
+    </div>
+    <div class="menu">
+      <div>Actualizar datos ahora</div>
+      <div>Cambiar meta (actual: 15 %)…</div>
+      <div>Bajar prioridad</div>
+      <div>Ocultar informe</div>
     </div>
     <div class="row">
       <div><b>Horas perdidas e inasistencias</b><small>Cupos sin aviso por mes y especialidad para recuperarlos</small></div>
