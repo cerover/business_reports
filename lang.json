@@ -1,0 +1,974 @@
+{
+  "languages": [
+    "es",
+    "zh",
+    "hi",
+    "ar",
+    "pt",
+    "fr",
+    "de",
+    "ru"
+  ],
+  "keys": {
+    "Adults (30–59)": [
+      "Adultos (30–59)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Age groups, returning people and neighborhoods": [
+      "Edades en 4 tramos, vecinos que vuelven y sectores",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "All professionals": [
+      "Todos los profesionales",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Amount": [
+      "Valor",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Area": [
+      "Área",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Attended": [
+      "Atendidas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Avg. min": [
+      "Min. prom.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Cancel": [
+      "Cancelar",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Change target...": [
+      "Cambiar meta...",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Children (0–14)": [
+      "Niños (0–14)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Community": [
+      "Comunidad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Community center": [
+      "Centro comunitario",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Completed visits": [
+      "Atenciones realizadas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Completed visits by team member": [
+      "Atenciones realizadas por profesional",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Contributions and income evolution by period": [
+      "Evolución de aportes e ingresos por período",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Daily": [
+      "Diario",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Daily settlement": [
+      "Liquidación diaria",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Daily settlement by professional": [
+      "Cierre diario por profesional",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Day": [
+      "Día",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Delivered by": [
+      "Entregado por",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Evolution by period": [
+      "Evolución por período",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Finance": [
+      "Sostenibilidad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "First-time visitors": [
+      "Personas nuevas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "General summary: how are we doing?": [
+      "Resumen general: ¿Cómo vamos?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Generated": [
+      "Generado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Hidden": [
+      "Oculto",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Hide report": [
+      "Ocultar informe",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Hours of care": [
+      "Horas de atención",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Last year": [
+      "Año pasado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Management reports in order of priority. Pick one on the right to read it or print it.": [
+      "Informes de gestión por orden de prioridad. Elige uno a la derecha para leerlo o imprimirlo.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Missed": [
+      "Perdidas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Missed hours and no-shows": [
+      "Horas perdidas e inasistencias",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Missed slots": [
+      "Horas perdidas sin aviso",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Missed slots by area": [
+      "Cupos perdidos por área",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Most requested services": [
+      "Servicios que más pide la comunidad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Move down": [
+      "Bajar prioridad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Move up": [
+      "Subir prioridad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "No-show %": [
+      "% Faltas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Older people (60+)": [
+      "Personas mayores (60+)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Others": [
+      "Resto",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Patient": [
+      "Paciente",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "People helped": [
+      "Personas atendidas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "People helped by age group": [
+      "Personas atendidas por tramo de edad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "People helped, yearly progress and main improvement": [
+      "Personas ayudadas, evolución anual y principal mejora",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Period": [
+      "Período",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Priority": [
+      "Prioridad",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Received": [
+      "Recibí conforme",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Recent years": [
+      "Últimos años",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Refresh data now": [
+      "Actualizar datos ahora",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Report hidden": [
+      "Informe oculto",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Reports": [
+      "Informes",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Returning visitors": [
+      "Vecinos que vuelven",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Save": [
+      "Guardar",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Schedule": [
+      "Agenda",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Scheduled": [
+      "Agendadas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Search report...": [
+      "Buscar informe...",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Service": [
+      "Servicio",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Services": [
+      "Servicios",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Services with highest demand and where to open more hours": [
+      "Atenciones con más demanda y dónde abrir más horas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Share": [
+      "Participación",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Subtotal": [
+      "Subtotal",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Summary": [
+      "Resumen",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Summary by service": [
+      "Resumen por servicio",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Sustainability and contributions": [
+      "Sostenibilidad y aportes",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Target": [
+      "Meta",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Target value": [
+      "Valor de la meta",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Team": [
+      "Equipo",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Team member": [
+      "Profesional",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Team workload and hours": [
+      "Carga y horas del equipo",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "There are no records for this period yet.": [
+      "Aún no hay registros para este período.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "This year": [
+      "Este año",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Total of the day": [
+      "Total del día",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Unannounced missed slots by month and area to recover capacity": [
+      "Cupos sin aviso por área para recuperar horas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Unit value": [
+      "Valor unitario",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Visit detail": [
+      "Detalle de atenciones",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Visits, services and value per professional on the chosen day": [
+      "Atenciones, servicios y valor por profesional en el día elegido",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "What decision this helps you make": [
+      "Qué decisión ayuda a tomar",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Who has a full schedule and where hours are available": [
+      "Quién tiene la agenda llena y quién puede recibir más",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Who we are helping": [
+      "A quiénes estamos ayudando",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Year": [
+      "Año",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Yearly evolution of completed visits": [
+      "Evolución anual de atenciones realizadas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "Young people (15–29)": [
+      "Jóvenes (15–29)",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "attended": [
+      "atendidas",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "business_reports: Deps.IDs is required": [
+      "business_reports: falta el generador de identificadores",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "business_reports: Deps.TenantID is required": [
+      "business_reports: falta el identificador de la organización",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "business_reports: Deps.Zone is required": [
+      "business_reports: falta la zona horaria",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "doc json": [
+      "documento",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "generated day": [
+      "día generado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "is closed": [
+      "período cerrado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "period key": [
+      "clave de período",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report code": [
+      "código de informe",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report data source is not connected": [
+      "la fuente de datos del informe no está conectada",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report not found": [
+      "informe no encontrado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report period is not valid": [
+      "el período elegido no es válido",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report setting already exists": [
+      "la configuración del informe ya existe",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "report target must be greater than zero": [
+      "la meta del informe debe ser mayor que cero",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  }
+}

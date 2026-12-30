@@ -1,8 +1,7 @@
 # business_reports
+<img src="docs/img/badges.svg">
 
 Informes y estadísticas claras de gestión para cualquier organización o rubro en el ecosistema `webtyp`: desde una clínica comunitaria sin fines de lucro hasta un centro de servicios comerciales.
-
-> STATUS (quitar esta nota al cerrar la ola inicial de informes): repositorio recién creado (`v0.0.1`); la API tipada, las pantallas `ui/` y la demo `seed/` se implementan tras cerrar las decisiones de diseño.
 
 ![Propuesta de pantalla](docs/img/propuesta-informes.png)
 
@@ -19,7 +18,7 @@ Quien dirige una organización —especialmente cuando su vocación es social o 
 ## Antes de comenzar
 
 - **Entorno local:** Go `1.27+`, `gotest`, `definitionc` y `langc` instalados desde `webtyp.com/devflow` y `webtyp.com/lang`.
-- **En la aplicación consumidora:** registrar un motor PDF para `document.FixedCopy` en `Browser.DocumentEngines` (por ejemplo `webtyp.com/pdf/frontend.NewEngine()`) y configurar los datos institucionales en `webtyp.com/organization` para el membrete automático.
+- **En la aplicación consumidora:** registrar un motor para `document.PrintOnly` en `Browser.DocumentEngines` (por ejemplo `webtyp.com/printhtml.NewEngine()`) y configurar los datos institucionales en `webtyp.com/organization` para el membrete automático.
 
 ## Guía paso a paso
 
@@ -34,6 +33,20 @@ gotest
 ```
 
 Resultado esperado: `gotest` termina en verde sin errores ni dependencias hacia otros módulos de dominio.
+
+### Paso 2: Conectarlo a tu aplicación
+
+Objetivo: que la pantalla «Informes» aparezca en el menú. Se declara el módulo en `config/app.go`, su pantalla (`reportsui.Screens`) en `config/browser.go` y su construcción en `config/backend/backend.go`:
+
+```go
+// La agenda responde todas las lecturas (cada una es opcional: sin ella, sus informes no aparecen).
+return businessreports.New(d.DB, businessreports.Deps{
+	IDs: d.IDs, TenantID: d.TenantID, Zone: d.Zone, Publisher: d.Events,
+	Attendance: booking, Services: booking, Team: booking, Community: booking, DailySettlement: booking,
+})
+```
+
+Resultado esperado: una lista de 6 informes; solo la ve quien tiene uso [`ManagesEverything` o `ReadsOnly`](definition.go). El servidor manda los rótulos como clave y la pantalla los traduce ([labels.go](labels.go)).
 
 ## Mapa de documentación
 

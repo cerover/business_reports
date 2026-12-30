@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="erd" viewBox="0 0 220 806" width="100%"><style>:root {
+  --color-primary: #654FF0;
+  --color-on-primary: #FFFFFF;
+  --color-success: #1e7a30;
+  --color-on-success: #FFFFFF;
+  --color-danger: #ba2c0d;
+  --color-on-danger: #FFFFFF;
+  --color-accent: #e8a33d;
+  --color-on-accent: #1C1C1E;
+  --color-warning: #d97706;
+  --color-on-warning: #FFFFFF;
+  --color-primary-gradient: #00ADD8;
+  --color-primary-image: linear-gradient(135deg, var(--color-primary,#654FF0), var(--color-primary-gradient,#00ADD8));
+  --color-primary-image-stops: var(--color-primary,#654FF0), var(--color-primary-gradient,#00ADD8);
+}
+
+:root {
+  --color-background: #FFFFFF;
+  --color-on-background: #1C1C1E;
+  --color-surface: #F2F2F7;
+  --color-on-surface: #1C1C1E;
+  --color-outline: #D1D1D6;
+  --color-muted: #6E6E73;
+  --color-surface-sunken: #dfdfe3;
+  --color-selection: #654ff026;
+  --color-on-selection: #1C1C1E;
+  --color-accent-wash: #e8a33d26;
+  --color-accent-hover: #e8a33db3;
+  --color-danger-wash: #ba2c0d4d;
+  --color-background-hovered: #cecece;
+  --color-background-focused: #9e9e9e;
+  --color-background-pressed: #717171;
+  --color-surface-hovered: #c3c3c7;
+  --color-surface-focused: #969699;
+  --color-surface-pressed: #6b6b6e;
+  --color-primary-hovered: #503ec1;
+  --color-primary-focused: #3c2e95;
+  --color-primary-pressed: #281e6a;
+  --color-accent-hovered: #bb822f;
+  --color-accent-focused: #906322;
+  --color-accent-pressed: #674616;
+  --color-success-hovered: #166125;
+  --color-success-focused: #0e491a;
+  --color-success-pressed: #07320f;
+  --color-danger-hovered: #952108;
+  --color-danger-focused: #721705;
+  --color-danger-pressed: #510d02;
+  --color-warning-hovered: #af5f04;
+  --color-warning-focused: #864702;
+  --color-warning-pressed: #5f3101;
+  --color-background-light: #FFFFFF;
+  --color-background-dark: #0D1117;
+  --color-on-background-light: #1C1C1E;
+  --color-on-background-dark: #E6EDF3;
+  --color-surface-light: #F2F2F7;
+  --color-surface-dark: #161B22;
+  --color-on-surface-light: #1C1C1E;
+  --color-on-surface-dark: #E6EDF3;
+  --color-outline-light: #D1D1D6;
+  --color-outline-dark: #30363D;
+  --color-muted-light: #6E6E73;
+  --color-muted-dark: #8B949E;
+}
+
+@supports (color: light-dark(#000, #fff)) and (color: color-mix(in oklab, #000, #fff)) {
+:root {
+  --color-background: light-dark(#FFFFFF, #0D1117);
+  --color-on-background: light-dark(#1C1C1E, #E6EDF3);
+  --color-surface: light-dark(#F2F2F7, #161B22);
+  --color-on-surface: light-dark(#1C1C1E, #E6EDF3);
+  --color-outline: light-dark(#D1D1D6, #30363D);
+  --color-muted: light-dark(#6E6E73, #8B949E);
+  --color-surface-sunken: color-mix(in oklab, light-dark(#F2F2F7,#161B22), light-dark(#1C1C1E,#E6EDF3) 8%);
+  --color-selection: color-mix(in oklab, #654FF0, transparent 85%);
+  --color-on-selection: light-dark(#1C1C1E,#E6EDF3);
+  --color-accent-wash: color-mix(in oklab, #e8a33d, transparent 85%);
+  --color-accent-hover: color-mix(in oklab, #e8a33d, transparent 30%);
+  --color-danger-wash: color-mix(in oklab, #ba2c0d, transparent 70%);
+  --color-background-hovered: color-mix(in oklab, var(--color-background), light-dark(black, white) var(--mix-hover));
+  --color-background-focused: color-mix(in oklab, var(--color-background), light-dark(black, white) var(--mix-focus));
+  --color-background-pressed: color-mix(in oklab, var(--color-background), light-dark(black, white) var(--mix-press));
+  --color-surface-hovered: color-mix(in oklab, var(--color-surface), light-dark(black, white) var(--mix-hover));
+  --color-surface-focused: color-mix(in oklab, var(--color-surface), light-dark(black, white) var(--mix-focus));
+  --color-surface-pressed: color-mix(in oklab, var(--color-surface), light-dark(black, white) var(--mix-press));
+  --color-primary-hovered: color-mix(in oklab, var(--color-primary), light-dark(black, white) var(--mix-hover));
+  --color-primary-focused: color-mix(in oklab, var(--color-primary), light-dark(black, white) var(--mix-focus));
+  --color-primary-pressed: color-mix(in oklab, var(--color-primary), light-dark(black, white) var(--mix-press));
+  --color-accent-hovered: color-mix(in oklab, var(--color-accent), light-dark(black, white) var(--mix-hover));
+  --color-accent-focused: color-mix(in oklab, var(--color-accent), light-dark(black, white) var(--mix-focus));
+  --color-accent-pressed: color-mix(in oklab, var(--color-accent), light-dark(black, white) var(--mix-press));
+  --color-success-hovered: color-mix(in oklab, var(--color-success), light-dark(black, white) var(--mix-hover));
+  --color-success-focused: color-mix(in oklab, var(--color-success), light-dark(black, white) var(--mix-focus));
+  --color-success-pressed: color-mix(in oklab, var(--color-success), light-dark(black, white) var(--mix-press));
+  --color-danger-hovered: color-mix(in oklab, var(--color-danger), light-dark(black, white) var(--mix-hover));
+  --color-danger-focused: color-mix(in oklab, var(--color-danger), light-dark(black, white) var(--mix-focus));
+  --color-danger-pressed: color-mix(in oklab, var(--color-danger), light-dark(black, white) var(--mix-press));
+  --color-warning-hovered: color-mix(in oklab, var(--color-warning), light-dark(black, white) var(--mix-hover));
+  --color-warning-focused: color-mix(in oklab, var(--color-warning), light-dark(black, white) var(--mix-focus));
+  --color-warning-pressed: color-mix(in oklab, var(--color-warning), light-dark(black, white) var(--mix-press));
+}
+
+}
+
+:root {
+  --mix-hover: 15%;
+  --mix-focus: 30%;
+  --mix-press: 45%;
+  --tone-color: transparent;
+}
+
+:root {
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-hero: clamp(2.5rem, 5.5vw, 4.5rem);
+  --text-display: clamp(4rem, 12vw, 9rem);
+}
+
+:root {
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+}
+
+:root {
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+:root {
+  --font-sans: "Roboto", system-ui, -apple-system, sans-serif;
+  --leading-normal: 1.5;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+
+:root {
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.10);
+}
+
+:root {
+  --duration-intent: 150ms;
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --ease-in-out: cubic-bezier(0.4, 0,   0.2, 1);
+  --ease-out: cubic-bezier(0,   0,   0.2, 1);
+}
+
+:root {
+  --z-base: 0;
+  --z-chrome: 50;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-tooltip: 500;
+}
+
+:root {
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+}
+
+:root {
+  --max-w-readable: 65ch;
+}
+
+:root {
+  --column-narrow: 12rem;
+  --column-medium: 20rem;
+  --column-wide: 30rem;
+  --column-thumbnail: 6rem;
+  --rail-narrow: 3.5rem;
+  --rail-wide: 12rem;
+  --control-height: 2.5rem;
+  --control-height-compact: 2.25rem;
+  --control-width: 2.75rem;
+  --chip-width: 10rem;
+  --chip-height: 1.25rem;
+  --veil-blur: 4px;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --viewport-h: 100dvh;
+}
+
+[data-toned="1"] {
+  background-color: color-mix(in oklab, var(--tone-color) 18%, var(--color-background,light-dark(#FFFFFF, #0D1117)));
+  color: color-mix(in oklab, var(--tone-color), light-dark(#000000, #ffffff) 32%);
+  border-color: color-mix(in oklab, var(--tone-color) 45%, var(--color-background,light-dark(#FFFFFF, #0D1117)));
+}
+
+:root:not([data-theme]) {
+  color-scheme: light;
+}
+
+@layer tokens, primitives, widgets, states;
+
+@layer widgets {
+.erd {
+  font-family: var(--font-sans,"Roboto", system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs,0.75rem);
+}
+.erd__band {
+  fill: #dfdfe3;
+  fill: var(--color-surface-sunken);
+  stroke: #D1D1D6;
+  stroke: var(--color-outline);
+}
+.erd__band-title {
+  font-size: var(--text-sm,0.875rem);
+  font-weight: var(--font-weight-bold,700);
+  color: #654FF0;
+  color: var(--color-primary);
+  -webkit-text-fill-color: #654FF0;
+  -webkit-text-fill-color: var(--color-primary);
+  fill: currentColor;
+}
+.erd__box {
+  fill: #F2F2F7;
+  fill: var(--color-surface);
+  stroke: #D1D1D6;
+  stroke: var(--color-outline);
+}
+.erd__box-error {
+  fill: #ba2c0d4d;
+  fill: var(--color-danger-wash);
+}
+.erd__box-external {
+  fill: #FFFFFF;
+  fill: var(--color-background);
+  stroke-dasharray: var(--space-1,0.25rem) var(--space-1,0.25rem);
+}
+.erd__column {
+  fill: #1C1C1E;
+  fill: var(--color-on-surface);
+  stroke: none;
+}
+.erd__column-error {
+  color: #ba2c0d;
+  color: var(--color-danger);
+  -webkit-text-fill-color: #ba2c0d;
+  -webkit-text-fill-color: var(--color-danger);
+  fill: currentColor;
+}
+.erd__column-key {
+  font-weight: var(--font-weight-bold,700);
+  color: #654FF0;
+  color: var(--color-primary);
+  -webkit-text-fill-color: #654FF0;
+  -webkit-text-fill-color: var(--color-primary);
+  fill: currentColor;
+}
+.erd__column-type {
+  fill: #6E6E73;
+  fill: var(--color-muted);
+  stroke: none;
+}
+.erd__edge {
+  fill: none;
+  stroke: #654FF0;
+  stroke: var(--color-primary);
+}
+.erd__edge-error {
+  fill: none;
+  stroke: #ba2c0d;
+  stroke: var(--color-danger);
+}
+.erd__edge-soft {
+  fill: none;
+  stroke: #654FF0;
+  stroke: var(--color-primary);
+  stroke-dasharray: var(--space-1,0.25rem) var(--space-1,0.25rem);
+}
+.erd__head {
+  fill: #654FF0;
+  fill: var(--color-primary);
+}
+.erd__name {
+  fill: #FFFFFF;
+  fill: var(--color-on-primary);
+  stroke: none;
+  font-weight: var(--font-weight-bold,700);
+}
+}
+
+
+
+</style><rect class="erd__band" x="0" y="0" width="220" height="806" rx="6"/><text class="erd__band-title" x="16" y="20">Module business_reports</text><g id="erd-table-business_report_setting"><title>business_report_setting</title><rect class="erd__box" x="16" y="30" width="181" height="150" rx="4"/><rect class="erd__head" x="17" y="31" width="179" height="23" rx="4"/><text class="erd__name" x="26" y="46">business_report_setting</text><text class="erd__column" x="26" y="67">id  <tspan class="erd__column-type">text</tspan>  <tspan class="erd__column-key">PK</tspan></text><text class="erd__column" x="26" y="85">tenant_id  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="103">report_code  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="121">priority  <tspan class="erd__column-type">int</tspan></text><text class="erd__column" x="26" y="139">hidden  <tspan class="erd__column-type">bool</tspan></text><text class="erd__column" x="26" y="157">target_value  <tspan class="erd__column-type">float</tspan></text><text class="erd__column" x="26" y="175">updated_at  <tspan class="erd__column-type">nano_time</tspan></text></g><g id="erd-table-business_report_snapshot"><title>business_report_snapshot</title><rect class="erd__box" x="16" y="196" width="188" height="168" rx="4"/><rect class="erd__head" x="17" y="197" width="186" height="23" rx="4"/><text class="erd__name" x="26" y="212">business_report_snapshot</text><text class="erd__column" x="26" y="233">id  <tspan class="erd__column-type">text</tspan>  <tspan class="erd__column-key">PK</tspan></text><text class="erd__column" x="26" y="251">tenant_id  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="269">report_code  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="287">period_key  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="305">is_closed  <tspan class="erd__column-type">bool</tspan></text><text class="erd__column" x="26" y="323">generated_day  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="341">doc_json  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="359">updated_at  <tspan class="erd__column-type">nano_time</tspan></text></g><g id="erd-table-report_catalog"><title>report_catalog</title><rect class="erd__box" x="16" y="380" width="167" height="222" rx="4"/><rect class="erd__head" x="17" y="381" width="165" height="23" rx="4"/><text class="erd__name" x="26" y="396">report_catalog</text><text class="erd__column" x="26" y="417">include_hidden  <tspan class="erd__column-type">bool</tspan></text><text class="erd__column" x="26" y="435">setting_id  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="453">report_code  <tspan class="erd__column-type">text</tspan>  <tspan class="erd__column-key">PK</tspan></text><text class="erd__column" x="26" y="471">title  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="489">subtitle  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="507">badge  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="525">priority  <tspan class="erd__column-type">int</tspan></text><text class="erd__column" x="26" y="543">hidden  <tspan class="erd__column-type">bool</tspan></text><text class="erd__column" x="26" y="561">has_target  <tspan class="erd__column-type">bool</tspan></text><text class="erd__column" x="26" y="579">target_value  <tspan class="erd__column-type">float</tspan></text><text class="erd__column" x="26" y="597">target_unit  <tspan class="erd__column-type">text</tspan></text></g><g id="erd-table-settlement_day"><title>settlement_day</title><rect class="erd__box" x="16" y="618" width="146" height="60" rx="4"/><rect class="erd__head" x="17" y="619" width="144" height="23" rx="4"/><text class="erd__name" x="26" y="634">settlement_day</text><text class="erd__column" x="26" y="655">iso_date  <tspan class="erd__column-type">text</tspan>  <tspan class="erd__column-key">PK</tspan></text><text class="erd__column" x="26" y="673">attended  <tspan class="erd__column-type">int</tspan></text></g><g id="erd-table-settlement_staff"><title>settlement_staff</title><rect class="erd__box" x="16" y="694" width="146" height="96" rx="4"/><rect class="erd__head" x="17" y="695" width="144" height="23" rx="4"/><text class="erd__name" x="26" y="710">settlement_staff</text><text class="erd__column" x="26" y="731">iso_date  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="749">staff_id  <tspan class="erd__column-type">text</tspan>  <tspan class="erd__column-key">PK</tspan></text><text class="erd__column" x="26" y="767">name  <tspan class="erd__column-type">text</tspan></text><text class="erd__column" x="26" y="785">attended  <tspan class="erd__column-type">int</tspan></text></g></svg>
