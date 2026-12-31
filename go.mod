@@ -8,10 +8,10 @@ require (
 	webtyp.com/css v0.4.54
 	webtyp.com/ddl v0.0.71
 	webtyp.com/document v0.1.0
-	webtyp.com/dom v0.13.50
+	webtyp.com/dom v0.13.51
 	webtyp.com/events v0.1.25
 	webtyp.com/fmt v1.0.6
-	webtyp.com/html v0.0.47
+	webtyp.com/html v0.0.48
 	webtyp.com/input v0.2.27
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.31
@@ -21,10 +21,10 @@ require (
 	webtyp.com/printhtml v0.1.0
 	webtyp.com/router v0.5.34
 	webtyp.com/storage v0.3.1
-	webtyp.com/svg v0.3.59
+	webtyp.com/svg v0.3.60
 	webtyp.com/time v0.7.2
 	webtyp.com/unixid v0.3.11
-	webtyp.com/view v0.7.7
+	webtyp.com/view v0.7.8
 	webtyp.com/widget v0.6.62
 	webtyp.com/widgetstyle v0.0.18
 )
@@ -40,7 +40,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
-	webtyp.com/icons v0.0.74 // indirect
+	webtyp.com/icons v0.0.75 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/securityevent v0.0.18 // indirect
