@@ -3,7 +3,7 @@ module github.com/cerover/business_reports
 go 1.27.4
 
 require (
-	webtyp.com/components v0.9.5
+	webtyp.com/components v0.9.7
 	webtyp.com/crud v0.1.2
 	webtyp.com/css v0.4.54
 	webtyp.com/ddl v0.0.70
