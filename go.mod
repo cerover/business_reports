@@ -21,7 +21,7 @@ require (
 	webtyp.com/printhtml v0.1.0
 	webtyp.com/router v0.5.33
 	webtyp.com/storage v0.3.0
-	webtyp.com/svg v0.3.56
+	webtyp.com/svg v0.3.57
 	webtyp.com/time v0.7.1
 	webtyp.com/unixid v0.3.10
 	webtyp.com/view v0.7.4
@@ -40,7 +40,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
-	webtyp.com/icons v0.0.71 // indirect
+	webtyp.com/icons v0.0.72 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/print v0.0.6 // indirect
 	webtyp.com/securityevent v0.0.17 // indirect
